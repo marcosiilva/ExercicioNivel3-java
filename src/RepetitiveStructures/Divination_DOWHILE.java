@@ -1,0 +1,32 @@
+package RepetitiveStructures;
+
+import java.util.Scanner;
+
+public class Divination_DOWHILE {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("=== Jogo de Adivinhação ===");
+        int drawnNumber = (int)(Math.random() * 100) + 1;
+        int kick;
+        int attempts = 0;
+
+        do {
+            System.out.print("Tente adivinhar o número: ");
+            kick = sc.nextInt();
+            attempts++;
+
+            if (kick < drawnNumber) {
+                System.out.println("Erro! O número é maior.");
+            } else if (kick > drawnNumber) {
+                System.out.println("Erro! O número é menor.");
+            } else {
+                System.out.println("Parabéns! Você acertou em " + attempts + " tentativas.");
+            }
+        } while (kick != drawnNumber);
+
+        sc.close();
+        System.out.println("=== Fim do Programa ===");
+    }
+}
