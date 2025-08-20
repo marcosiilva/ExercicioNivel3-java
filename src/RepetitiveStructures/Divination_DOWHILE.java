@@ -26,7 +26,7 @@ public class Divination_DOWHILE {
             }
         } while (kick != drawnNumber);
 
-        sc.close();
         System.out.println("=== Fim do Programa ===");
+        sc.close();
     }
 }

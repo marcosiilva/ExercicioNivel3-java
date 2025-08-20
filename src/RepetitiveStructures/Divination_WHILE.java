@@ -29,8 +29,8 @@ public class Divination_WHILE {
                 System.out.println("Parabéns! Você acertou em " + attempts + " tentativas.");
             }
         }
-            sc.close();
 
         System.out.println("=== Fim do Programa ===");
+        sc.close();
     }
 }

@@ -10,5 +10,6 @@ public class OddNumbers_FOR {
             System.out.println(i);
         }
         System.out.println("=== Fim do Programa ===");
+        sc.close();
     }
 }

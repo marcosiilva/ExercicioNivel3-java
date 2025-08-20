@@ -14,5 +14,6 @@ public class OddNumbers_DOWHILE {
         } while (i <= max);
 
         System.out.println("=== Fim do Programa ===");
+        sc.close();
     }
 }
